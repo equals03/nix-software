@@ -8,11 +8,11 @@
   }:
     stdenv.mkDerivation (finalAttrs: {
       pname = "noodle";
-      version = "1.0.0";
+      version = "1.0.2";
 
       src = fetchurl {
         url = "https://github.com/wilfredinni/noodle/releases/download/v${finalAttrs.version}/noodle-linux-x86_64";
-        hash = "sha256-DpaJt9f2gpRxo653pLHWNS+5KpG8kGDAyvcIamQJ7no=";
+        hash = "sha256-ZTQXl5sXfKP1eGd7i/IEunuEfCoZQh+sgCqY7vGj/kU=";
       };
 
       dontUnpack = true;
