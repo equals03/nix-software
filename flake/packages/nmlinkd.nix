@@ -6,16 +6,16 @@
   }:
     rustPlatform.buildRustPackage rec {
       pname = "nmlinkd";
-      version = "0.4.0";
+      version = "0.5.0";
 
       src = fetchFromGitHub {
         owner = "SubZ69";
         repo = "nmlinkd";
         rev = "v${version}";
-        hash = "sha256-DllpsAHcyUprEeutR3QdKVxMAzvzIOX7/lqnFLBI1Bs=";
+        hash = "sha256-1TSywbX8B1Twe6HkOwnXvFDwvmtVZku/3dLMMcl31Po=";
       };
 
-      cargoHash = "sha256-5prZ1Jm/7QIQVB7XHV+2USvACz69fcKm0w0DeqioTxk=";
+      cargoHash = "sha256-Mn+5foiWj1Yf9Zj9jdyaybFC22/Af8906cFRKB0VW7U=";
 
       # tests fail within the nix sandbox due to mutations
       # TODO: selectively exclude failing tests
