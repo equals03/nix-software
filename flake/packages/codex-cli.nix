@@ -1,13 +1,16 @@
 {inputs, ...}: {
   perSystem = {
     system,
+    pkgs,
     lib,
     ...
   }: let
     codex-cli = inputs.codex-cli.packages.${system}.default or null;
   in {
     packages = lib.optionalAttrs (codex-cli != null) {
-      inherit codex-cli;
+      codex-cli = codex-cli.override {
+        libz = pkgs.zlib;
+      };
     };
   };
 }
