@@ -312,11 +312,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796459985,
-        "narHash": "sha256-AZFmkgxVzf8pAhn1IBXYyU2NJbHI5o0zg+6ptEIfHbA=",
+        "lastModified": 1796739320,
+        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "81aaf405385a4a2b475fa9983647adf5e057f87b",
+        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
         "type": "github"
       },
       "original": {
@@ -333,11 +333,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796763623,
-        "narHash": "sha256-dQ75iyKGt+UJWJ3raTljJP9Kj4PAt8gslrGn2DnjuoQ=",
+        "lastModified": 1796861576,
+        "narHash": "sha256-RBthKsVMFYaEIMI8bhb+If8xn/yqwkOYuZlzLiy2Dxw=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "6465dad5b0eaf93e0c3f7150446a0994469ecdb8",
+        "rev": "3de8094d7c4f661f37e621e64280766887f91d39",
         "type": "github"
       },
       "original": {
@@ -359,11 +359,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796346882,
-        "narHash": "sha256-NVBHZH5oB3Fdwtlujgw/jte3EhqBlGqnS4DfiQSOmDg=",
+        "lastModified": 1796870582,
+        "narHash": "sha256-Aluvo16KZRfHDEM183DTsB9V42q1wbhLa8CxTtZN4rc=",
         "owner": "rbright",
         "repo": "nix-pi-agent",
-        "rev": "f716937163abb4a3b0febeda7bd647c69018fa74",
+        "rev": "7d8b81102b4c380e6102c631ff9f6492925ec0a9",
         "type": "github"
       },
       "original": {
@@ -403,11 +403,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796734815,
-        "narHash": "sha256-16u9PWMkrOfMsOO8p2urejRYNYy7N71Dotu7C5t1x08=",
+        "lastModified": 1796826847,
+        "narHash": "sha256-YDaJSc5ZB3oIet8ib5qS0VUgVzPXY9R96CQ+pA+VtP0=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "00937cecb042acd8f76a06824f4af5c2fad1b043",
+        "rev": "0e754f122e4ba67a11066ca5e6c469e421a083cc",
         "type": "github"
       },
       "original": {
@@ -453,11 +453,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796796205,
-        "narHash": "sha256-eZG+Vcbamg9BP16rM+6XW3BSkEhD67RlbpXCsYPhfU8=",
+        "lastModified": 1796852161,
+        "narHash": "sha256-hNl2gdKljS6Qod/IT8AjiqYtG9VI4N1lfYK2vzb3TVo=",
         "owner": "omarcresp",
         "repo": "t3code-flake",
-        "rev": "d12f39fb2202b4a36cf8c505207a00340c55f6c4",
+        "rev": "0b3c2bbdeb266a78ebd20494f0c7ef2a6debede9",
         "type": "github"
       },
       "original": {
