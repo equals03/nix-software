@@ -9,7 +9,7 @@ on:
         default: ""
         type: string
   schedule:
-    - cron: "0 2 * * 0,3"
+    - cron: "17 6 * * 0,3"
 
 permissions:
   contents: write
