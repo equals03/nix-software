@@ -7,7 +7,9 @@
     # Function that takes default buildFHSEnv arguments and returns modified arguments
     customizeFHSEnv ? args: args,
   }: let
-    fhs = {additionalPkgs ? _pkgs: []}: let
+    fhs = {
+      additionalPkgs ? _pkgs: [],
+    }: let
       inherit (neovim) pname version;
       inherit (neovim.meta) mainProgram;
 

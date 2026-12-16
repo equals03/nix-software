@@ -9,16 +9,16 @@
   }:
     rustPlatform.buildRustPackage (finalAttrs: {
       pname = "worktrunk";
-      version = "0.85.0";
+      version = "0.85.1";
 
       src = fetchFromGitHub {
         owner = "max-sixty";
         repo = "worktrunk";
         tag = "v${finalAttrs.version}";
-        hash = "sha256-B8c1jw/X6uQhyFVYJXi7fyOT8djweG8TigxNNYQHsZ0=";
+        hash = "sha256-O/UZ4wruEl4mifOHiBjv6YAzk0sHa5wEL+vrlYe/VXs=";
       };
 
-      cargoHash = "sha256-BRZObfvzbUr9PKO6CLue4ecQMZdp4Yul+l3R2ZX5SSU=";
+      cargoHash = "sha256-9eKRH8x0XXjV5asYHG5eAQaZWrSMydlsZYH2hopZD9g=";
 
       cargoBuildFlags = ["--package=worktrunk"];
 
