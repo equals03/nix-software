@@ -42,11 +42,12 @@
       then ":"
       else lib.concatMapStrings (spec: "  ${attemptCall spec}\n") specs;
 
-    caseArms = lib.concatMapStrings (spec:
-      "    ${lib.escapeShellArg spec.name})\n"
-      + "      ${attemptCall spec}\n"
-      + "      ;;\n")
-    specs;
+    caseArms =
+      lib.concatMapStrings (spec:
+        "    ${lib.escapeShellArg spec.name})\n"
+        + "      ${attemptCall spec}\n"
+        + "      ;;\n")
+      specs;
 
     update-packages = pkgs.writeShellApplication {
       name = "update-packages";

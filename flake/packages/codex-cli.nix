@@ -7,7 +7,7 @@
     codex-cli = inputs.codex-cli.packages.${system}.default or null;
   in {
     packages = lib.optionalAttrs (codex-cli != null) {
-      codex-cli = codex-cli;
+      inherit codex-cli;
     };
   };
 }
