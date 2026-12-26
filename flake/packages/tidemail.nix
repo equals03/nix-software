@@ -8,13 +8,13 @@
   }:
     buildGoModule (finalAttrs: {
       pname = "tidemail";
-      version = "1.13.0";
+      version = "1.14.0";
 
       src = fetchFromGitHub {
         owner = "allisonhere";
         repo = "tidemail";
         tag = "v${finalAttrs.version}";
-        hash = "sha256-cKDsZiQFc1P7xzfm8hqy9pmSfTQStAJOu0WmthoVNzE=";
+        hash = "sha256-Lltms82qYGJoqjNOYRotLj3Li2cstblPG2yMD4htV2I=";
       };
 
       vendorHash = "sha256-PMIUGwO/Imb8YydC3qxdf/V1aWjqol+XFhZA6HmjnhQ=";
