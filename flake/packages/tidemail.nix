@@ -8,16 +8,16 @@
   }:
     buildGoModule (finalAttrs: {
       pname = "tidemail";
-      version = "1.14.0";
+      version = "1.14.1";
 
       src = fetchFromGitHub {
         owner = "allisonhere";
         repo = "tidemail";
         tag = "v${finalAttrs.version}";
-        hash = "sha256-Lltms82qYGJoqjNOYRotLj3Li2cstblPG2yMD4htV2I=";
+        hash = "sha256-8GGTpAk/WJCBX/hmL08euHAukabjWRfMHt2A1Bt0854=";
       };
 
-      vendorHash = "sha256-PMIUGwO/Imb8YydC3qxdf/V1aWjqol+XFhZA6HmjnhQ=";
+      vendorHash = "sha256-N4Gzvn9UGqAL6hJqM28zpFUmKDi+0+nb3t5tacAQyD0=";
 
       # Upstream release builds also link in a Google OAuth client. This
       # package does not. Set TIDEMAIL_GOOGLE_CLIENT_ID and
