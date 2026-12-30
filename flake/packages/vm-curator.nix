@@ -9,13 +9,13 @@
   }:
     rustPlatform.buildRustPackage rec {
       pname = "vm-curator";
-      version = "1.5.0";
+      version = "1.5.2";
 
       src = fetchFromGitHub {
         owner = "mroboff";
         repo = "vm-curator";
         rev = "v${version}";
-        hash = "sha256-Yy2G8QKeqSy9BPuCK2mN9DvJhWXP2goEit+/d3ilMKM=";
+        hash = "sha256-URiDP+2o9U4E0O8DGrWSkgifxd9rq4mImjMyaNyLfqw=";
       };
 
       cargoLock = {
