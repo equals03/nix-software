@@ -24,6 +24,10 @@
             curl
             wl-clipboard
 
+            # treesitter
+            gcc
+            tree-sitter
+
             # dotnet
             curl
             icu
